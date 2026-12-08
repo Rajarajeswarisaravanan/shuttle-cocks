@@ -62,13 +62,14 @@ export default function HomeScreen({ onGoToLogin }) {
           }}
         >
           <video
+            src={`${import.meta.env.BASE_URL}video.mp4`}
             autoPlay
             loop
             muted
             playsInline
             className="h-full w-full object-cover brightness-125 contrast-110 saturate-110"
           >
-            <source src="/video.mp4" type="video/mp4" />
+            <source src={`${import.meta.env.BASE_URL}video.mp4`} type="video/mp4" />
           </video>
         </div>
 
